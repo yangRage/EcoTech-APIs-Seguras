@@ -1,0 +1,37 @@
+# Credenciales y variables de entorno sensibles
+.env
+.env.*
+!.env.example
+
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Herramientas de pruebas, cobertura y análisis estático
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Configuración de editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos empaquetados locales
+*.zip
